@@ -1,0 +1,13 @@
+name: CustomWeapons
+version: 1.0.0
+main: me.cw.CustomWeapons
+api-version: '26.2'
+commands:
+  reroll:
+    description: Pay 1 wither skull + 8 diamond blocks for a random weapon
+  cwgive:
+    description: "Admin: /cwgive <weapon> [strength]"
+    permission: customweapons.admin
+permissions:
+  customweapons.admin:
+    default: op
